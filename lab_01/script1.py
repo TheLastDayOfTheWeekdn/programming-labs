@@ -1,0 +1,5 @@
+m = float(input("Введите m - "))
+g = float(input("Введите g - "))
+a = float(input("Введите a - "))
+T = m * (g + a)
+print("T = {:.4f}".format(T))
